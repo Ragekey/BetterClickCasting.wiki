@@ -1,6 +1,6 @@
 # Better Click Casting Wiki
 
-Welcome to the official documentation for **Better Click Casting** for *WoW Forever* (and modern Classic clients).
+Welcome to the official documentation for **Better Click Casting** for *WoW Forever*.
 
 **Better Click Casting** upgrades Blizzard's built-in **Click Cast Bindings** (`ClickBindingFrame`) and **Spellbook** (`PlayerSpellsFrame`) with full **Spell Rank support**, **Smart Rank Rules**, **1-Click Spellbook Binding**, a **Unit Frame Hover Overlay**, and **Character Profile Sharing**, all while staying 100% native and taint-free.
 
