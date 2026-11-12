@@ -33,7 +33,7 @@ When you open `/bcc`, **Better Click Casting** automatically opens your Spellboo
 
 ## 3. Spell Ranks, Smart Rank Rules & Trainer Upgrades
 
-In Classic and *WoW Forever*, spells have multiple ranks with different healing/damage values and mana costs.
+In *WoW Forever*, spells have multiple ranks with different healing/damage values and mana costs.
 
 ### Visual Rank Indicators & Inline Rank Switcher
 * **Rank & Live Mana Display**: Every spell row in `ClickBindingFrame` shows its exact bound rank and current mana cost.
